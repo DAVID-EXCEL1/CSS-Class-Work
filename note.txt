@@ -1,0 +1,44 @@
+Inline External and Internal CSS 
+Color, Font Stylings, Box Model
+
+
+HTML - Structure of your webpage
+CSS - Design Modification Beautification
+
+
+
+attributes - style="" - Inline CSS
+tags - <style></style> - in your head tag - Internal css
+a css file  = a tag to connect your css with html in my head - External css
+
+
+Selectors
+Element Selector 
+Class Selector - give your element a class attribute using the name of your choice, instead of calling the element name you can now call on the class using a .
+ID Selector -give your element an id attribute using the name of your choice, instead of calling the element name you can now call on the id using an #
+
+Font Stylings
+Font-families (generic, Font Names) - Done
+Font CDN (Google Fonts, Adobe Fonts) - Done
+Font size, Font style, Font Weight, etc  - Done
+Text decoration, line height, letter spacing, word spacing, etc. - Done
+Text transform,text align, text-indent,text-shadow (text-shadow: 2px 2px 5px black ;) -
+Color: hex code, names, RGB, RGBA.
+
+
+Families
+Serif - cap and shoe / edges
+San Serif - Clean guys
+Monospace
+Decorative/Fantasy
+Handwriting/Cursive
+
+
+ font-family: 'Times New Roman', Times, serif;
+ Name: Tolani, Joseph, James, Peter, David, Oluwasegun, Jesuseun, Nathaniel, Adebayo;
+
+
+
+
+
+
